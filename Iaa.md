@@ -1,0 +1,1 @@
+Ir para [Palavras Importantes](https://github.com/ADRIELcreed/Caderno-de-Anotacoes/wiki/Palavras-importantes)
