@@ -16,4 +16,4 @@ O Duck Typing faz parte da Programação Orientada a Objeto(POO). O Duck Typing 
 
 ### Parâmetros da URL
 
-...
+Esses parâmetros são como variáveis para o nosso programa
