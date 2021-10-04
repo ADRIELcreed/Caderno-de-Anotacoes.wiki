@@ -13,3 +13,7 @@ O Duck Typing faz parte da Programação Orientada a Objeto(POO). O Duck Typing 
 
 ### Mixins
 ...
+
+### Parâmetros da URL
+
+...
