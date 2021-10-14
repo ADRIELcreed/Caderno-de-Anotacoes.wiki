@@ -20,3 +20,6 @@ As Expressões Regulares(Regular Expressions) ou RegEx...
 ### Parâmetros da URL
 
 Esses parâmetros são como variáveis para o nosso programa
+
+### Métodos Especiais
+...
